@@ -1,0 +1,12 @@
+import React from "react";
+
+function Products() {
+  return (
+    <section>
+      <h2>Products/Services Section</h2>
+      <p>This section lists products or services offered.</p>
+    </section>
+  );
+}
+
+export default Products;
